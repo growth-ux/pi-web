@@ -1,0 +1,21 @@
+lib/markdown-list-continuation.test.mjs
+  s_eaee807f29bc02::t_072f3203e1929a 184-204
+lib/markdown-list-continuation.ts
+  s_eaee807f29bc02::t_d2069a58b39832 278-279,291-297,303-308
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "86f6ad4b3f723b6d55c276af7ad0c477b4cf1eac",
+  "prompts": {},
+  "sessions": {
+    "s_eaee807f29bc02": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ad2b-f72f-7a82-a162-13c895008e57",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "growth-ux <237253615+growth-ux@users.noreply.github.com>"
+    }
+  }
+}
